@@ -1,0 +1,2 @@
+WAKEUP: Attacker data!
+DESTRUCT: Attacker data!
